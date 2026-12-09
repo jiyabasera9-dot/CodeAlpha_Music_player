@@ -74,7 +74,7 @@ nav {
     display: grid;
     grid-template-columns: repeat(1, 3fr);
     justify-items: center;
-    gap: 25px;
+    gap: 20px;
     width: 100%;
     
 }
